@@ -1,0 +1,1 @@
+child = instance_create_layer(x, y, "turrets", turret, {host : id})

@@ -1,0 +1,2 @@
+goal = oBigCrank
+hp = maxHp

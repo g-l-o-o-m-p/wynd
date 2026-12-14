@@ -1,0 +1,1 @@
+instance_create_layer(x, y, "instances", oEnemyHead, {direction : direction, spd : spd * 3})
